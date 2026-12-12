@@ -1,0 +1,33 @@
+/**
+ * @name Floating Panelss
+ * @author rydav99 // sudo.yay
+ * @version 1.0.0
+ * @description Stock Discord colours with an easy one-section palette. The member list is a slim avatar-only strip until you hover it, then it expands into a floating card. The server list floats on hover too.
+ * @source https://github.com/rydav99/floating-panels
+ * @website https://github.com/rydav99
+ */
+
+/* IMPORT CSS */
+/*@import url("");*/
+
+:root {
+/* BACKGROUND COLORS */
+  --background-primary: #313338; /* main background color (hex, rgb or hsl) [default: #2f3136] */
+  --background-secondary: #202225; /* secondary background color (hex, rgb or hsl) [default: #202225] */
+  --background-tertiary: #18191c; /* tertiary background color (hex, rgb or hsl) [default: #18191c] */
+  --background-accent: #5865f2; /* accent background color (hex, rgb or hsl) [default: #5865f2] */
+/* TEXT COLORS */
+  --text-normal: #dcddde; /* main text color (hex, rgb or hsl) [default: #dcddde] */
+  --text-muted: #72767d; /* muted text color (hex, rgb or hsl) [default: #72767d] */
+  --text-link: #00aff4; /* link text color (hex, rgb or hsl) [default: #00aff4] */
+/* INTERACTIVE COLORS - TOOL BAR, BUTTONS (EG. MUTE, DEAFEN, ETC.)*/
+  --interactive-normal: #5865f2; /* normal interactive color (hex, rgb or hsl) [default: #5865f2] */
+  --interactive-hover: #4752c4; /* hover interactive color (hex, rgb or hsl) [default: #4752c4] */
+  --interactive-active: #3a3f54; /* active interactive color (hex, rgb or hsl) [default: #3a3f54] */
+  --interactive-muted: #4e5057; /* muted interactive color (hex, rgb or hsl) [default: #4e5057] */
+/* STATUS COLORS */
+  --status-online: #43b581; /* online status color (hex, rgb or hsl) [default: #43b581] */
+  --status-idle: #faa61a; /* idle status color (hex, rgb or hsl) [default: #faa61a] */
+  --status-dnd: #f04747; /* dnd status color (hex, rgb or hsl) [default: #f04747] */
+  --status-invisible: #747f8d; /* invisible status color (hex, rgb or hsl) [default: #747f8d] */
+}
